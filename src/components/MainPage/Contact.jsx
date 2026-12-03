@@ -238,10 +238,10 @@ const Contact = () => {
                 </Button>
               </Box>
               <Box>
-                <Button sx={{ color: "#efb603", fontSize: "16px", textTransform:"none" }} href="tel:+573106409960"
+                <Button sx={{ color: "#efb603", fontSize: "16px", textTransform:"none" }} href="tel:+573122377845"
                   target={"_blank"}>
                   <PhoneAndroidIcon sx={{ mr: 2 }} />
-                  <span style={{ color: "#000032" }}>3106409960</span>
+                  <span style={{ color: "#000032" }}>3122377845</span>
                 </Button>
               </Box>
               <Box>
@@ -287,9 +287,9 @@ const Contact = () => {
                 </Tooltip>
               </Box>
               <Box>
-                <Button sx={{ color: "#efb603", fontSize: "16px", textTransform:"none" }} component={ReactWhatsapp} number="57-310-640-9960" message={wMessage}>
+                <Button sx={{ color: "#efb603", fontSize: "16px", textTransform:"none" }} component={ReactWhatsapp} number="57-312-237-7845" message={wMessage}>
                   <WhatsApp sx={{ mr: 2 }} />
-                  <span style={{ color: "#000032" }}>3106409960</span>
+                  <span style={{ color: "#000032" }}>3122377845</span>
                 </Button>
               </Box>
               <Box>

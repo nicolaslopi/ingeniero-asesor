@@ -179,12 +179,12 @@ const MainPage = () => {
       <Box sx={{ position: "fixed", bottom: 20, right: 3 }}>
         <ButtonGroup orientation="vertical">
           <IconButton 
-            size="medium" sx={{ color: "white", bgcolor: "green", mb:1, "&:hover":{color: "white", bgcolor: "green"} }}
-            onClick={() => gtag_report_conversion(`https://wa.me/573106409960?text=${encodeURIComponent(wMessage)}`)}
+            size="medium" sx={{ color: "white", bgcolor: "red", mb:1, "&:hover":{color: "white", bgcolor: "green"} }}
+            onClick={() => gtag_report_conversion(`https://wa.me/573122377845?text=${encodeURIComponent(wMessage)}`)}
           >
             <WhatsApp sx={{ fontSize: 40 }} />
           </IconButton>
-          <IconButton size="medium" sx={{ color: "white", bgcolor: "#0063cc", "&:hover":{color: "white", bgcolor: "#0063cc"}}} href="tel:+573106409960" target={"_blank"}>
+          <IconButton size="medium" sx={{ color: "white", bgcolor: "#0063cc", "&:hover":{color: "white", bgcolor: "#0063cc"}}} href="tel:+573122377845" target={"_blank"}>
             <PhoneAndroidIcon sx={{ fontSize: 40 }} />
           </IconButton>
         </ButtonGroup>
